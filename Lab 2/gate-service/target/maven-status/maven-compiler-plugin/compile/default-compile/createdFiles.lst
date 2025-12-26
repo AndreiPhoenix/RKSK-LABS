@@ -1,0 +1,8 @@
+ru\zelinskaia\gate_service\client\DataServiceClient.class
+ru\zelinskaia\gate_service\controller\StudentController.class
+ru\zelinskaia\gate_service\model\StudentCreateRequest.class
+ru\zelinskaia\gate_service\model\StudentResponse.class
+ru\zelinskaia\gate_service\api\ApiUtil.class
+ru\zelinskaia\gate_service\GateServiceApplication.class
+ru\zelinskaia\gate_service\api\StudentsApi.class
+ru\zelinskaia\gate_service\config\GlobalExceptionHandler.class

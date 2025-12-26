@@ -1,0 +1,66 @@
+openapi: 3.0.0
+info:
+  title: Gate Service API
+  version: 1.0.0
+paths:
+  /students:
+    post:
+      summary: Create a new student
+      operationId: createStudent
+      requestBody:
+        description: Student data
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/StudentCreateRequest'
+      responses:
+        '201':
+          description: Student created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StudentResponse'
+  /students/{studentId}:
+    get:
+      summary: Get student by ID
+      operationId: getStudentById
+      parameters:
+        - name: studentId
+          in: path
+          required: true
+          schema:
+            type: integer
+            format: int64
+      responses:
+        '200':
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StudentResponse'
+        '404':
+          description: Student not found
+
+components:
+  schemas:
+    StudentCreateRequest:
+      type: object
+      properties:
+        fullName:
+          type: string
+        passport:
+          type: string
+      required:
+        - fullName
+        - passport
+    StudentResponse:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        fullName:
+          type: string
+        passport:
+          type: string

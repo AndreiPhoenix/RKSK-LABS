@@ -1,0 +1,8 @@
+com\andrei\data_service\model\StudentResponse.class
+com\andrei\data_service\entity\Student.class
+com\andrei\data_service\repository\StudentRepository.class
+com\andrei\data_service\DataServiceApplication.class
+com\andrei\data_service\api\ApiUtil.class
+com\andrei\data_service\api\StudentsApi.class
+com\andrei\data_service\model\StudentCreateRequest.class
+com\andrei\data_service\controller\StudentController.class

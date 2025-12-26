@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: gate-service
+
+  cloud:
+    openfeign:
+      client:
+        config:
+          default:
+            connectTimeout: 5000
+            readTimeout: 5000
+
+server:
+  port: 8081  # gate-service на порту 8081
+
+data-service:
+  url: http://localhost:8080
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html

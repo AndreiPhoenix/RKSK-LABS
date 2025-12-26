@@ -1,0 +1,26 @@
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <changeSet id="create-schema" author="admin">
+        <sql>
+            CREATE SCHEMA IF NOT EXISTS utmn;
+        </sql>
+    </changeSet>
+
+    <changeSet id="create-table-student" author="admin">
+        <createTable tableName="student" schemaName="utmn">
+            <column name="id" type="BIGSERIAL" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="fio" type="VARCHAR(128)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="passport" type="VARCHAR(20)">
+                <constraints nullable="false" unique="true"/>
+            </column>
+        </createTable>
+    </changeSet>
+</databaseChangeLog>
