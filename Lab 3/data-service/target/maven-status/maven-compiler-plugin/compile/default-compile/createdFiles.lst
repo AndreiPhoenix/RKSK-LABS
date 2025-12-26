@@ -1,0 +1,7 @@
+ru\andrei\data\controller\UserEventController.class
+ru\andrei\data\repository\UserEventRepository.class
+ru\andrei\data\entity\UserEvent.class
+ru\andrei\data\service\UserEventService.class
+ru\andrei\data\DataServiceApplication.class
+ru\andrei\data\dto\UserEventResponse.class
+ru\andrei\data\controller\HealthController.class

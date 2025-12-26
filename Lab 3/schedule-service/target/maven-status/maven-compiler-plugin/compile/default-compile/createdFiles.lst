@@ -1,0 +1,9 @@
+ru\andrei\schedule\scheduler\DataTransferScheduler.class
+ru\andrei\schedule\controller\ManualTransferController.class
+ru\andrei\schedule\controller\HealthController.class
+ru\andrei\schedule\dto\UserEventDTO.class
+ru\andrei\schedule\config\RestTemplateConfig.class
+ru\andrei\schedule\scheduler\SchedulerConfig.class
+ru\andrei\schedule\ScheduleServiceApplication.class
+ru\andrei\schedule\config\AppConfig.class
+ru\andrei\schedule\config\OpenApiConfig.class

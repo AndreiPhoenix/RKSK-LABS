@@ -1,0 +1,29 @@
+services:
+  # PostgreSQL для data-service
+  postgres:
+    image: postgres:15-alpine
+    container_name: postgres-lab
+    environment:
+      POSTGRES_DB: lab_db
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  # ClickHouse для report-service (опционально)
+  clickhouse:
+    image: clickhouse/clickhouse-server:latest
+    container_name: clickhouse-lab
+    ports:
+      - "8123:8123"
+    environment:
+      CLICKHOUSE_DB: db
+      CLICKHOUSE_USER: user
+      CLICKHOUSE_PASSWORD: pass
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

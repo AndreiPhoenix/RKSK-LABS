@@ -1,0 +1,5 @@
+ru\andrei\report\config\AppConfig.class
+ru\andrei\report\dto\UserEventDTO.class
+ru\andrei\report\service\ClickHouseSimulationService.class
+ru\andrei\report\controller\AnalyticsController.class
+ru\andrei\report\ReportServiceApplication.class
